@@ -1,0 +1,9 @@
+name: spotify-automation
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - requests
+    - python-dotenv

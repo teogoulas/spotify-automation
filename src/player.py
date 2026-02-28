@@ -12,7 +12,7 @@ def run_applescript(script: str) -> str:
 def open_spotify() -> None:
     """Launch Spotify if not already open."""
     run_applescript('tell application "Spotify" to activate')
-    time.sleep(3)
+    time.sleep(1)
 
 def play_track(uri: str) -> None:
     """Play a specific track by Spotify URI."""

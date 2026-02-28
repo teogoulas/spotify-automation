@@ -23,22 +23,11 @@ A macOS Python script that automates Spotify playback — repeatedly plays a tar
    cd spotify-automation
    ```
 
-2. **Create a conda environment**
+2. **Create and activate the conda environment**
 
    ```bash
-   conda create -n spotify-automation python=3.10
-   ```
-
-3. **Activate the conda environment**
-
-   ```bash
+   conda env create -f environment.yml
    conda activate spotify-automation
-   ```
-
-4. **Install dependencies**
-
-   ```bash
-   pip install -r requirements.txt
    ```
 
 5. **Configure environment variables**
@@ -66,7 +55,7 @@ A macOS Python script that automates Spotify playback — repeatedly plays a tar
 
 1. Go to [developer.spotify.com](https://developer.spotify.com) and log in
 2. Click **Dashboard** → **Create App**
-3. Fill in a name and description; set the redirect URI to `http://localhost` (required but unused here)
+3. Fill in a name and description; set the redirect URI to `http://127.0.0.1:3000` (required but unused here)
 4. After creation, open your app and click **Settings**
 5. Copy the **Client ID** and **Client Secret**
 6. Set them in your `.env`:
